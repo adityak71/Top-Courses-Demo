@@ -12,6 +12,7 @@ A responsive React application that fetches course data from an API and allows u
 
 <p align="center">
   <a href="https://github.com/adityak71/Top-Courses-Demo">GitHub Repo</a> •
+  <a href="https://www.linkedin.com/in/aditya-kumar-lpu">Linkedin</a> •
   <a href="https://i-will-update-it-later.vercel.app">Live Demo</a>
 </p>
 
@@ -324,6 +325,35 @@ Learned
 
 ---
 
+
+## Screenshots
+
+### Homepage
+
+![Homepage](public/Screenshots/homepage.png)
+
+The home screen shows the main heading and the full courses card grid.
+
+### Filtering
+
+![Filtering](public/Screenshots/filtering.png)
+
+This view shows the filtered card by selecting button card.
+
+### API failed
+
+![Api Failed](public/Screenshots/apiFailed.png)
+
+This screenshot Shows The UI when API gets Failed.
+
+### Loading Bar
+
+![Loading Bar](public/Screenshots/fetchingData.png)
+
+This screenshot shows the Loading Bar While API fetching data.
+
+---
+
 ## 📂 Project Structure
 
 ```
@@ -368,3 +398,12 @@ Built while learning React and modern frontend development through hands-on prac
 ---
 
 ### ⭐ If you found this project helpful, consider giving it a star!
+
+
+## 👨‍💻 Author
+
+**Aditya Kumar**
+
+Computer Science Engineering Student
+
+Built with ❤️ while learning modern React.js.
