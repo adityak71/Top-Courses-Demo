@@ -13,7 +13,7 @@ A responsive React application that fetches course data from an API and allows u
 <p align="center">
   <a href="https://github.com/adityak71/Top-Courses-Demo">GitHub Repo</a> •
   <a href="https://www.linkedin.com/in/aditya-kumar-lpu">Linkedin</a> •
-  <a href="https://i-will-update-it-later.vercel.app">Live Demo</a>
+  <a href="https://top-courses-demo.vercel.app/">Live Demo</a>
 </p>
 
 <p align="center">
